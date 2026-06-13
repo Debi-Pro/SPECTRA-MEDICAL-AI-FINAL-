@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────
+   Global base — single source of truth
+───────────────────────────────────────── */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050b14;
+  color: #e8f4f8;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Text rhythm */
+h1, h2, h3 {
+  line-height: 1.08;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Smooth font rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─────────────────────────────────────────
+   Hero gradient text
+───────────────────────────────────────── */
+
+.hero-gradient {
+  background: linear-gradient(90deg, #00f5c4 0%, #1dd1ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
